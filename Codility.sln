@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37328.6 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{F2A71F9B-5D33-465A-A702-920D77279786}") = "CodilityFS", "CodilityFS\CodilityFS.fsproj", "{2293A15A-01CB-4A0E-9691-022F7F885A69}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2293A15A-01CB-4A0E-9691-022F7F885A69}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2293A15A-01CB-4A0E-9691-022F7F885A69}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2293A15A-01CB-4A0E-9691-022F7F885A69}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2293A15A-01CB-4A0E-9691-022F7F885A69}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {57F2698D-7627-4FDF-9ADD-33D4F6DC0BDA}
+	EndGlobalSection
+EndGlobal
